@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Gautam Bhan, Hridbijoy Chakraborty, Parushya. “Spatialising Urban Vulnerability: Perspectives from COVID-19 Food Relief in Delhi.” Economic and Political Weekly, 57, 29 (July 2022)"
+  },
+  {
+    "objectID": "research.html#published-papers",
+    "href": "research.html#published-papers",
+    "title": "Research",
+    "section": "",
+    "text": "Gautam Bhan, Hridbijoy Chakraborty, Parushya. “Spatialising Urban Vulnerability: Perspectives from COVID-19 Food Relief in Delhi.” Economic and Political Weekly, 57, 29 (July 2022)"
+  },
+  {
+    "objectID": "research.html#working-papers",
+    "href": "research.html#working-papers",
+    "title": "Research",
+    "section": "Working Papers",
+    "text": "Working Papers\nEmmerich Davies, Ashwini Deshpande, Parushya.“Power to the Parents? Representation and Interest Aggregation in Delhi”"
+  },
+  {
+    "objectID": "research.html#active-research-projects",
+    "href": "research.html#active-research-projects",
+    "title": "Research",
+    "section": "Active Research Projects",
+    "text": "Active Research Projects\n\nProperty Rights and Political Strategy (Proposed Dissertation Project)\nRepresentation and Participation in Public Institutions - Do Numbers Alone Guarantee Voice?  &gt; Descriptive representation in public institutions is increasingly considered important for politi- cal participation and equitable distribution of public goods in democratic practice. The hypothe- sized mechanism hinges on the translation of descriptive similarity to the population – numbers – into participatory outcomes – voice. I use the case of public schools in Delhi, India, which un- der a recent institutional reform was mandated to increase descriptive representation of women elected from student-parent bodies in decision-making committees. I use original data from a lab-in-field setting of committee meetings conducted across 32 schools and employ multilevel modeling to estimate factors associated with participation in deliberative decision-making. I find that increased representation of women does not automatically translate into a proportional in- crease in participation. Instead, this relationship depends on the characteristics of the agenda- setting authority as well as the socio-economic demographics of the individual and the group. The finding has insights for designing decentralized public institutions and studying represen- tation by analyzing individual-level participation as a nested interaction with social groups and instituional characteristics"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Independent Instruction, Georgetown University\nMath Camp Co-Instructor (PhD Course) Fall 2024, Fall 2025\nMethods Brown Bag (PhD Student Series) Fall 2025\nGraduate Teaching Assistance, Georgetown University\nCapstone in Political Economy (Undergraduate) Spring 2025\nCausal Inference and Research Design (PhD Course) Fall 2023, 2024\nBig Data Management and Analytics (Graduate School of Business) Spring 2024, 2025\nIntroduction to Modern Polling (Undergraduate) Spring 2024\nPrior Experience, Ashoka University\nUrbanization (Graduate) Spring 2017\nWater and Sanitation (Graduate) Fall 2016\nPhilosophy of Science (Undergraduate) 2016 - 2017"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Parushya",
+    "section": "",
+    "text": "I am a Ph.D. student in Government at Georgetown University, specializing in Comparative Politics and Political Methodology. My dissertation examines how property rights—conceptualized as symbolic, consumptive, and productive rights—shape individuals’ political strategies and political behavior, with a regional focus on India. Methodologically, I combine formal theory, fieldwork, and advanced quantitative approaches, including causal inference, spatial analysis, and Bayesian hierarchical modeling.\nIn addition to my research, I am deeply committed to teaching and mentoring. I have extensive experience as a teaching assistant for graduate-level courses in quantitative methods and co-lead initiatives such as Math Camp and the Methods Brown Bag series, which broaden methodological training in the department. I also design reproducible, digital-first research and teaching materials using Quarto, GitHub, and open-source workflows, reflecting my commitment to accessible, transparent scholarship.\nOutside of academia, I enjoy exploring cooking science and photography."
+  }
+]
